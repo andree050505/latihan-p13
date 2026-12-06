@@ -1,0 +1,19 @@
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+app = FastAPI(title="API Kuliah AI")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:3000"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+
+@app.get("/")
+def beranda():
+    return {"pesan": "API Kuliah AI berjalan"}
+
+
+# TODO 2: Tulis TeksIn, Ringkasan, prompt SISTEM, dan POST /ringkas
