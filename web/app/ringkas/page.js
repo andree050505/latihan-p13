@@ -66,7 +66,7 @@ export default function HalamanRingkas() {
         <h1 style={{ marginTop: 0 }}>Ringkas Pengumuman Kampus</h1>
 
         <label htmlFor="teks-pengumuman" style={{ display: "block", fontWeight: 600, marginBottom: 6 }}>
-          Teks Pengumuman (minimal 20 karakter)
+          Teks Pengumuman (50 sampai 4100 karakter)
         </label>
         <textarea
           id="teks-pengumuman"
@@ -84,7 +84,7 @@ export default function HalamanRingkas() {
             disabled={memuat}
             style={{ padding: "10px 18px", background: "#1d4ed8", color: "#fff", border: "none", borderRadius: 6, cursor: memuat ? "not-allowed" : "pointer", fontWeight: 600 }}
           >
-            {memuat ? "Sedang meringkas dengan AI..." : "Ringkas dengan AI"}
+            {memuat ? "Sedang meringkas dengan AI (perkiraan ~2 detik)..." : "Ringkas dengan AI"}
           </button>
 
           {memuat && (
@@ -93,7 +93,7 @@ export default function HalamanRingkas() {
               onClick={batal}
               style={{ padding: "10px 18px", background: "#dc2626", color: "#fff", border: "none", borderRadius: 6, cursor: "pointer", fontWeight: 600 }}
             >
-              Batal
+              Batalkan
             </button>
           )}
         </div>

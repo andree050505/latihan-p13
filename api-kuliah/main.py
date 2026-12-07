@@ -18,7 +18,7 @@ app.add_middleware(
 
 
 class TeksIn(BaseModel):
-    teks: str = Field(min_length=20, max_length=4000)
+    teks: str = Field(min_length=50, max_length=4100)
 
 
 class Ringkasan(BaseModel):
